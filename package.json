@@ -1,0 +1,21 @@
+{
+  "name": "nombreyapellido",
+  "version": "1.0.0",
+  "description": "Este es el primer punto de node.js",
+  "homepage": "https://github.com/guilleheredia09/NombreyApellido#readme",
+  "bugs": {
+    "url": "https://github.com/guilleheredia09/NombreyApellido/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guilleheredia09/NombreyApellido.git"
+  },
+  "license": "ISC",
+  "author": "Guillermina Heredia",
+  "type": "module",
+  "main": "PuntoUno.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node PuntoUno.js"
+  }
+}
